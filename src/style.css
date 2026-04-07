@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+form,
+.welcome {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+p {
+  font-size: 14px;
+  color: #666;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #185fa5;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #185fa5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.error {
+  font-size: 13px;
+  color: #e24b4a;
+  background: #fff0f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ffd0d0;
+}
+
+.welcome {
+  text-align: center;
+  gap: 16px;
+}
+
+.welcome h1 {
+  font-size: 22px;
+}
+
+.welcome button {
+  background: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+  font-weight: 400;
+}
+
+.welcome button:hover {
+  background: #f5f5f5;
+  opacity: 1;
+}
